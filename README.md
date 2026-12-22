@@ -1,6 +1,6 @@
-# AIM-PHI Results Visualization
+# AIM Results Visualization
 
-This repository contains R scripts for visualizing the results of an AIM-PHI.
+This repository contains R scripts for visualizing the results of the AIM model.
 
 ## Directory Structure
 
